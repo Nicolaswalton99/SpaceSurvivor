@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bi7wji74yk1xx"]
+
+[ext_resource type="Script" uid="uid://dmdx8c5wdfmxb" path="res://scripts/menu.gd" id="1_xdvgc"]
+
+[node name="Menu" type="Control" unique_id=148072751]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xdvgc")
+
+[node name="Background" type="ColorRect" parent="." unique_id=2096612526]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05805987, 0.17960742, 0.36923873, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1735309890]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=119276504]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Title" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1021648591]
+layout_mode = 2
+text = "SPACE SURVIVOR"
+
+[node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1227050756]
+layout_mode = 2
+text = "INICIAR JUEGO"
+
+[node name="ExitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2028439002]
+layout_mode = 2
+text = "SALIR"

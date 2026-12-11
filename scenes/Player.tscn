@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d4mo8inrt3x10"]
+
+[ext_resource type="Texture2D" uid="uid://btg0vcw2tysc4" path="res://assets/player/player_b_m.png" id="1_p0vlq"]
+[ext_resource type="Script" uid="uid://5c2wq8nutjbj" path="res://scripts/player.gd" id="1_v6fml"]
+[ext_resource type="PackedScene" uid="uid://d3u5xyen3i2jy" path="res://scenes/Bullet.tscn" id="2_3li8b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(47, 49)
+
+[node name="Player" type="CharacterBody2D" unique_id=1714790362]
+position = Vector2(240, 620)
+script = ExtResource("1_v6fml")
+bullet_scene = ExtResource("2_3li8b")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=631658360]
+texture = ExtResource("1_p0vlq")
+
+[node name="ShootPoint" type="Marker2D" parent="." unique_id=1890960617]
+position = Vector2(0, -35)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=320321859]
+position = Vector2(-0.5, -2.5)
+shape = SubResource("RectangleShape2D_bhunq")

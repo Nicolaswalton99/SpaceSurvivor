@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://busrbmd4dqrwr"]
+
+[ext_resource type="Script" uid="uid://63xyrlm87www" path="res://scripts/enemy.gd" id="1_55jtl"]
+[ext_resource type="Texture2D" uid="uid://bo4ankei7w7wb" path="res://assets/enemies/enemy_1_b_m.png" id="2_mpr68"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
+size = Vector2(56, 48)
+
+[node name="Enemy" type="Area2D" unique_id=634949044]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_55jtl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1939251961]
+texture = ExtResource("2_mpr68")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=554648625]
+position = Vector2(-1, -1)
+shape = SubResource("RectangleShape2D_bhunq")
